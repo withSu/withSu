@@ -46,6 +46,17 @@ Information & Communication Engineering · Chungbuk National University
 
 ## Publications
 
+### Integrated M.S./Ph.D. Research
+
+Hanyang University
+
 - **2026 · UbiComp / ISWC** — [Agent-Assisted Data Construction for Industrial Visual Inspection: Toward Automated Anomaly Detection](https://withsu.github.io/ubicomp26-agent-assisted/)
+
+<br>
+
+### Undergraduate Research (B.S.)
+
+Chungbuk National University
+
 - **2025 · ICTC** — [Lightweight Hybrid Network Intrusion Detection Method based on AutoEncoder-XGBoost](https://ieeexplore.ieee.org/document/11388644)
 - **2025 · ICROS** — [A Hierarchical Approach for Detecting Tiny Components Including Soldering Areas in PCB Images](https://withsu.github.io/assets/papers/icros-2025-tiny-components.pdf)
