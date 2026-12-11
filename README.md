@@ -41,3 +41,11 @@ Information & Communication Engineering · Chungbuk National University
 
 - **재단법인 미래와 소프트웨어 정보보안 공모전 · 장려상**  
   AI 기반 정보보안 통합 서비스 개발
+
+<br>
+
+## Publications
+
+- **2026 · UbiComp / ISWC** — [Agent-Assisted Data Construction for Industrial Visual Inspection: Toward Automated Anomaly Detection](https://withsu.github.io/ubicomp26-agent-assisted/)
+- **2025 · ICTC** — [Lightweight Hybrid Network Intrusion Detection Method based on AutoEncoder-XGBoost](https://ieeexplore.ieee.org/document/11388644)
+- **2025 · ICROS** — [A Hierarchical Approach for Detecting Tiny Components Including Soldering Areas in PCB Images](https://withsu.github.io/assets/papers/icros-2025-tiny-components.pdf)
