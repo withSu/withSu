@@ -50,7 +50,7 @@ Information & Communication Engineering · Chungbuk National University
 
 Hanyang University
 
-- **2026 · UbiComp / ISWC** — [Agent-Assisted Data Construction for Industrial Visual Inspection: Toward Automated Anomaly Detection](https://withsu.github.io/ubicomp26-agent-assisted/)
+- **2026 · UbiComp / ISWC** — [Agent-Assisted Data Construction for Industrial Visual Inspection: Toward Automated Anomaly Detection](https://doi.org/10.1145/3798063.3837228) · [Project](https://withsu.github.io/ubicomp26-agent-assisted/)
 
 <br>
 
